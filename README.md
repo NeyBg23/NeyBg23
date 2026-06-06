@@ -25,6 +25,3 @@ FerneyBg</a></h1>
 * I am a Full Stack developer from 🇨🇴 Colombia.
   
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=NeyBG%20Developer&theme=city-lights&hide_border=&locale=es&short_numbers=&date_format=M%20j%5B%2C%20Y%5D&exclude_days=Mon&card_height=200)](https://git.io/streak-stats)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=NeyBg23&hide_progress=false)
