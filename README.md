@@ -1,17 +1,23 @@
-# Hola, soy Ferney · NeyBg23
+# ¡Hola! Soy Ferney 👋 · NeyBg23
+
+<img align="right" src="assets/programador.svg" width="220" alt="Un pequeño programador sonriente frente a su portátil" />
 
 **Desarrollador de software | Estudiante de Ingeniería de Sistemas**  
-Colombia
+🇨🇴 Colombia
 
 Me gusta construir soluciones que resuelvan problemas reales. Trabajo en aplicaciones web, sistemas de información y herramientas que ayudan a los negocios a organizar sus procesos, vender y atender mejor a sus clientes.
 
 Combino lo que aprendo en la universidad con el desarrollo de proyectos comerciales y personales. Este perfil reúne parte de ese recorrido.
 
+Me disfruto el proceso: aprender algo nuevo, probar ideas y encontrar la solución, incluso cuando toca intentarlo más de una vez. 😄
+
+<br clear="both" />
+
 ---
 
-## Proyectos destacados
+## 🚀 Proyectos destacados
 
-### Soluciones empresariales
+### 💼 Soluciones empresariales
 
 | Proyecto | Enfoque |
 | --- | --- |
@@ -21,14 +27,14 @@ Combino lo que aprendo en la universidad con el desarrollo de proyectos comercia
 
 El código de estos proyectos se mantiene privado para proteger la información de los negocios.
 
-### Aplicaciones y prototipos
+### 💻 Aplicaciones y prototipos
 
 | Proyecto | Descripción |
 | --- | --- |
 | [Sirley Gómez · Silhouette & Harmony](https://github.com/NeyBg23/sirley-gomez-spa) | Sitio bilingüe con reservas, administración y tarjetas de regalo. |
 | [Plataforma de rifas](https://github.com/NeyBg23/plataforma-rifas) | Prototipo en desarrollo con autenticación, administración y base de datos. Demo sin ventas ni pagos. |
 
-### Universidad y aprendizaje
+### 🎓 Universidad y aprendizaje
 
 - [Inventario Forestal Nacional — frontend](https://github.com/NeyBg23/ifn-fronted-web): proyecto académico de gestión de brigadas e informes.
 - [Proyecto Integrador Fitosanitario](https://github.com/NeyBg23/ProyectoIntegradorFitosanitario): proyecto de formación en Ingeniería de Sistemas.
@@ -37,7 +43,9 @@ También conservo ejercicios, experimentos y prototipos de distintas etapas de m
 
 ---
 
-## Tecnologías
+## 🛠️ Tecnologías
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![React](https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-238B6B?style=flat-square&logo=supabase&logoColor=white)
 
 | Área | Herramientas |
 | --- | --- |
@@ -47,7 +55,7 @@ También conservo ejercicios, experimentos y prototipos de distintas etapas de m
 | Despliegue | Firebase, Vercel, hosting web |
 | Desarrollo | Git, GitHub |
 
-## En qué me enfoco
+## 🎯 En qué me enfoco
 
 - Desarrollo web y sistemas de información.
 - Bases de datos, integración de servicios y automatización.
@@ -58,4 +66,4 @@ También conservo ejercicios, experimentos y prototipos de distintas etapas de m
 
 [Ver mis repositorios públicos](https://github.com/NeyBg23?tab=repositories)
 
-*Aprender, construir y mejorar.*
+*Aprender, construir, disfrutar y mejorar. ☕*
