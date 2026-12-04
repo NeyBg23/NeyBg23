@@ -19,11 +19,11 @@ Me disfruto el proceso: aprender algo nuevo, probar ideas y encontrar la soluci�
 
 ### 💼 Soluciones empresariales
 
-| Proyecto | Enfoque |
-| --- | --- |
-| **INK-SU** | Comercio electrónico, gestión de productos y atención al cliente. |
-| **Catalog Core** | Desarrollo de catálogos digitales reutilizables. |
-| **Ofertas América** | Sistemas de gestión comercial, inventario y punto de venta. |
+| Proyecto | Enfoque | Acceso |
+| --- | --- | --- |
+| **[INK-SU](https://inksu.shophai.online/)** | Comercio electrónico, gestión de productos y atención al cliente. | [Visitar tienda ↗](https://inksu.shophai.online/) |
+| **Catalog Core** | Motor de catálogos digitales reutilizables. | En desarrollo |
+| **Ofertas América ERP/POS** | Gestión comercial, inventario y punto de venta. | En desarrollo |
 
 El código de estos proyectos se mantiene privado para proteger la información de los negocios.
 
