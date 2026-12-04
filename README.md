@@ -1,6 +1,6 @@
 # ¡Hola! Soy Ferney 👋 · NeyBg23
 
-<img align="right" src="assets/programador.svg" width="220" alt="Un pequeño programador sonriente frente a su portátil" />
+<img align="right" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" width="300" alt="Programador animado escribiendo código" />
 
 **Desarrollador de software | Estudiante de Ingeniería de Sistemas**  
 🇨🇴 Colombia
